@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-edge-orchestrator:
+    build: ..
+    image: dcentral-edge-orchestrator:latest
+    container_name: dcentral-edge-orchestrator-did
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
